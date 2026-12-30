@@ -550,6 +550,93 @@ details.more[open] summary::after { transform: rotate(-135deg); }
 .av-tag.after { color: var(--sage-deep); background: var(--sage-soft); border: 1px solid var(--sage-line); }
 .coach-foot { font-size: 12px; color: var(--quiet); line-height: 1.55; margin-top: 10px; }
 
+/* ── 2027 운세 ── */
+.luck-banner {
+  background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 16px;
+  padding: 11px 12px 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0;
+}
+.luck-toprow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.luck-badge {
+  font-size: 12px; font-weight: 700; color: var(--accent-strong);
+  background: var(--card); border: 1px solid var(--accent-line); border-radius: 999px;
+  padding: 3px 10px; line-height: 1.45;
+}
+.luck-gods {
+  font-size: 12.5px; font-weight: 700; color: var(--gold-deep);
+  background: var(--amber-soft); border: 1px solid var(--hair-amber); border-radius: 999px;
+  padding: 3px 10px; line-height: 1.45;
+}
+.luck-gods b { font-weight: 800; }
+.luck-head {
+  font-family: Hahmlet, serif; font-size: 19px; font-weight: 800; line-height: 1.35;
+  letter-spacing: -.01em; color: var(--text); text-wrap: balance;
+}
+.luck-kw { display: flex; flex-wrap: wrap; gap: 6px; }
+.luck-kw li {
+  font-size: 12.5px; font-weight: 700; color: var(--accent-strong); background: var(--card);
+  border: 1px solid var(--accent-line); border-radius: 999px; padding: 3px 10px; line-height: 1.45;
+}
+.luck-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-top: 10px; }
+.luck-box {
+  background: var(--fill); border-radius: 13px; padding: 9px 10px 10px; min-width: 0;
+  display: flex; flex-direction: column; gap: 3px;
+}
+.luck-box .lb-k { font-size: 11.5px; font-weight: 700; color: var(--gold-deep); line-height: 1.4; }
+.luck-box p { font-size: 12.8px; line-height: 1.5; color: var(--text); }
+.luck-box.sage { background: var(--sage-soft); }
+.luck-box.sage .lb-k { color: var(--sage-deep); }
+.luck-box.tip { background: var(--amber-soft); border: 1px solid var(--hair-amber); }
+.luck-rhythm {
+  margin-top: 9px; padding-top: 9px; border-top: 1px solid var(--line);
+  font-size: 12.5px; color: var(--quiet); line-height: 1.5;
+}
+.luck-rhythm b { color: var(--accent-strong); font-weight: 700; }
+.luck-rhythm i { font-style: normal; color: var(--faint); margin: 0 2px; }
+
+/* ── 인생 4단계 흐름 ── */
+.life-line { display: flex; flex-direction: column; gap: 10px; }
+.life-step {
+  position: relative; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 9px; min-width: 0;
+}
+.life-step:not(:last-child)::after {
+  content: ""; position: absolute; left: 14px; top: 30px; bottom: -10px; width: 2px;
+  background: var(--hair); border-radius: 2px;
+}
+.life-rail { display: flex; justify-content: center; align-items: flex-start; }
+.life-num {
+  position: relative; z-index: 1; flex: none; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent-strong); border: 1.5px solid var(--accent-line);
+  display: grid; place-items: center; font-family: Hahmlet, serif; font-size: 14px; font-weight: 700; line-height: 1;
+}
+.life-step.now .life-num { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
+.life-body {
+  background: var(--fill); border: 1px solid transparent; border-radius: 14px;
+  padding: 10px 11px 11px; min-width: 0;
+}
+.life-step.now .life-body { background: var(--amber-soft); border-color: var(--amber-line); }
+.life-top { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 7px; margin-bottom: 5px; }
+.life-stage { font-family: Hahmlet, serif; font-size: 15.5px; font-weight: 800; color: var(--text); line-height: 1.3; }
+.life-age { font-size: 11.5px; font-weight: 600; color: var(--quiet); line-height: 1.4; }
+.now-badge {
+  margin-left: auto; font-size: 11px; font-weight: 700; color: var(--on-ink);
+  background: var(--ink); border-radius: 999px; padding: 2px 9px; line-height: 1.55; white-space: nowrap;
+}
+.life-pillar-line { display: flex; align-items: center; gap: 5px; margin-bottom: 4px; min-width: 0; }
+.lp-char {
+  flex: none; width: 34px; height: 34px; border-radius: 10px; display: inline-grid; place-items: center;
+  font-family: Hahmlet, serif; font-size: 19px; font-weight: 700; line-height: 1;
+}
+.life-pname { font-size: 13px; font-weight: 700; color: var(--text); line-height: 1.35; margin-left: 3px; min-width: 0; }
+.life-gods { font-size: 11.5px; color: var(--quiet); line-height: 1.45; margin: 0 0 7px; }
+.life-head { font-size: 14.5px; font-weight: 700; line-height: 1.45; color: var(--text); margin-bottom: 2px; }
+.life-desc { font-size: 13.3px; line-height: 1.55; color: var(--text); }
+.life-desc b { font-weight: 700; }
+.life-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.life-chips li {
+  font-size: 11.5px; font-weight: 700; color: var(--gold-deep); background: var(--card);
+  border: 1px solid var(--hair-amber); border-radius: 999px; padding: 2px 8px; line-height: 1.5;
+}
+
 /* ── footer ── */
 .foot { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 8px; }
 .coach-open {
@@ -713,6 +800,8 @@ details.more[open] summary::after { transform: rotate(-135deg); }
       <section class="card" id="pillarCard" aria-label="사주팔자"></section>
       <section class="card" id="ohaengCard" aria-label="오행 밸런스와 십성 분포"></section>
       <section class="card" id="traitCard" aria-label="타고난 기질과 성격"></section>
+      <section class="card" id="luckCard" aria-label="2027년 운세"></section>
+      <section class="card" id="lifeCard" aria-label="인생 4단계 흐름"></section>
       <section class="card" id="healthCard" aria-label="건강과 에너지 케어"></section>
       <section class="card" id="ctaCard" aria-label="상담 문의"></section>
     </div>
@@ -1290,6 +1379,125 @@ function siSummary(siCount) {
       topLine: '인성이 1위 — 배우고 깊이 생각하는 힘이 커요.',
       lowLine: '인성이 가장 적어요 — 쉬어 가며 배우는 시간이 보약이에요.' }
   ];
+
+  /* ── 2027년 정미년(丁未年) 운세 (일간 10종별 · 천간 丁 / 지지 未 본기 기준) ── */
+  var LUCK_STEM = 3, LUCK_BRANCH = 7; /* 2027 丁未 */
+  var LUCK_2027 = [
+    /* 0 甲 갑목 */
+    { head: '표현을 펼치고 실속을 챙기는 해!', kw: ['표현', '실속', '정리'],
+      flow: '풀어내는 힘이 커지고 기반을 다지는 해',
+      work: '말이 기회를 열어요 · 돈은 지키며 관리',
+      health: '생각이 많아 잠이 얕아요 · 목·어깨 풀기',
+      tip: '아침 따뜻한 물 + 일정한 식사 시간',
+      rhythm: ['표현하고 넓히기', '결실 정리하기'] },
+    /* 1 乙 을목 */
+    { head: '즐기는 일이 기회를 부르는 해!', kw: ['활용', '기회', '여유'],
+      flow: '즐기며 하는 일이 잘 풀리고 길이 열려요',
+      work: '부드러움이 무기 · 활동 넓히면 수확도 커져요',
+      health: '먹을 자리가 많아요 · 저녁은 가볍게',
+      tip: '식후 10분 가볍게 걷기',
+      rhythm: ['좋아하는 일에 쓰기', '기회 골라 집중하기'] },
+    /* 2 丙 병화 */
+    { head: '열정은 넓게, 계산은 차분히 하는 해!', kw: ['열정', '표현', '관리'],
+      flow: '나설 일이 많아요 · 쓸 곳을 먼저 골라요',
+      work: '말발이 빛나요 · 함께 쓰는 돈은 경계 정하기',
+      health: '달아오르기 쉬워요 · 카페인·야식 줄이기',
+      tip: '오후 햇빛 10분 + 잠 전 호흡 5분',
+      rhythm: ['도전하고 표현하기', '지출 정리하기'] },
+    /* 3 丁 정화 */
+    { head: '내 페이스로 일상을 꾸리는 해!', kw: ['자기다움', '일상', '나눔'],
+      flow: '남보다 내 리듬을 찾는 데 마음이 가요',
+      work: '내 방식이 통해요 · 수입·지출 같이 정리',
+      health: '기운은 고르게 · 식사 시간은 일정하게',
+      tip: '세 끼 같은 시간에 챙겨 먹기',
+      rhythm: ['내 루틴 만들기', '좋은 사람과 나누기'] },
+    /* 4 戊 무토 */
+    { head: '배움과 쉼으로 중심을 다지는 해!', kw: ['안정', '배움', '내실'],
+      flow: '새로 벌이기보다 받아들이고 익히는 해',
+      work: '멘토의 도움이 닿아요 · 지인 거래는 선 긋기',
+      health: '생각이 많아 몸이 굳어요 · 식후 산책',
+      tip: '식후 10분 산책 + 규칙적인 세 끼',
+      rhythm: ['배우고 자격 챙기기', '지출 점검하기'] },
+    /* 5 己 기토 */
+    { head: '내실을 다지며 리듬을 정비하는 해!', kw: ['정비', '직관', '내 페이스'],
+      flow: '안을 알차게 채우는 해 · 정리 시간이 힘',
+      work: '직관이 좋아요 · 내 몫 먼저 챙기기',
+      health: '생각이 길면 잠이 얕아요 · 자기 전 화면 끄기',
+      tip: '아침 따뜻한 수분 + 규칙적인 식사 시간',
+      rhythm: ['혼자 정리하고 배우기', '내 리듬 다지기'] },
+    /* 6 庚 경금 */
+    { head: '책임과 배움으로 반듯하게 서는 해!', kw: ['신뢰', '자격', '균형'],
+      flow: '맡은 일을 단단히 해내며 인정받는 해',
+      work: '약속을 지키면 평이 좋아요 · 재물은 안정 관리',
+      health: '예민해지기 쉬워요 · 깊은 호흡과 바른 자세',
+      tip: '잠들기 전 깊은 날숨 5분',
+      rhythm: ['공부·자격 챙기기', '책임 범위 정리하기'] },
+    /* 7 辛 신금 */
+    { head: '새 기준을 세우며 한 가지씩 다듬는 해!', kw: ['다듬기', '용기', '정리'],
+      flow: '어려운 일도 해내는 힘 · 한 가지씩 다듬기',
+      work: '깐깐한 기준이 실력을 올려요 · 지출 기록',
+      health: '긴장이 쌓여요 · 일찍 잠, 미지근한 물 자주',
+      tip: '잠 전 미지근한 물, 화면 끄고 자리',
+      rhythm: ['어려운 일 하나 도전하기', '기준과 지출 다듬기'] },
+    /* 8 壬 임수 */
+    { head: '생각을 말로 풀고 질서를 만드는 해!', kw: ['표현', '질서', '넓은 시야'],
+      flow: '넓게 보고 아이디어를 꺼내는 해',
+      work: '기획·발표에 강해요 · 지출 규칙 먼저 정하기',
+      health: '머리를 많이 써요 · 수분·수면, 물가 산책',
+      tip: '물 한 잔 가까이, 자정 전에 잠자리',
+      rhythm: ['아이디어 꺼내기', '지출·일정 질서 세우기'] },
+    /* 9 癸 계수 */
+    { head: '조용히 키운 실력이 빛나는 해!', kw: ['집중', '꾸준함', '성장'],
+      flow: '쌓아 온 것을 천천히 드러내는 해',
+      work: '묵묵한 성실함이 통해요 · 무리한 확장은 쉬기',
+      health: '체력이 여리면 쉬기 먼저 · 몸 따뜻하게',
+      tip: '잠 전 따뜻한 차 한 잔, 밤 11시 취침',
+      rhythm: ['한 가지 배움에 집중하기', '책임감 가볍게 나누기'] }
+  ];
+
+  /* ── 인생 4단계 흐름 (근묘화실: 년주 소년기 · 월주 청년기 · 일주 중년기 · 시주 말년기) ── */
+  var GOD_GROUP = { '비견': 0, '겁재': 0, '식신': 1, '상관': 1, '편재': 2, '정재': 2, '편관': 3, '정관': 3, '편인': 4, '정인': 4 };
+  var LIFE_STAGE = [
+    { name: '소년기', age: '0~19세', pillar: '년주' },
+    { name: '청년기', age: '20~39세', pillar: '월주' },
+    { name: '중년기', age: '40~59세', pillar: '일주' },
+    { name: '말년기', age: '60세+', pillar: '시주' }
+  ];
+  var LIFE_HEAD = [
+    ['또래와 어울리며 내 뜻을 세우는 성장기', '호기심과 표현이 앞서는 성장기', '현실 감각이 일찍 눈뜨는 성장기', '예절과 규칙을 먼저 배우는 성장기', '배움과 보살핌 속에 크는 성장기'],
+    ['내 힘으로 길을 만드는 도전기', '재능을 시험하고 표현하는 활동기', '일과 돈의 감각을 익히는 시기', '책임을 짊어지며 성장하는 시기', '배움과 자격을 쌓는 시기'],
+    ['나다움의 중심을 세우는 시기', '내 방식대로 표현하고 나누는 시기', '결실을 챙기고 균형을 다지는 시기', '책임과 내 삶을 조율하는 시기', '배운 것을 삶으로 익히는 시기'],
+    ['내 페이스로 누리는 결실', '좋아하는 것을 나누며 누리는 결실', '차곡차곡 남기는 안정된 결실', '한 발 물러서며 누리는 결실', '회복과 배움 속에 깊어지는 결실']
+  ];
+  var LIFE_DESC = [
+    ['어릴 때부터 내 뜻을 굽히지 않는 기질이었어요. 함께 어울리며 자존감의 바탕을 만들었습니다.',
+     '궁금한 것을 바로 드러내고 만들어 보던 시기예요. 그 호기심이 지금의 재능 밑천이 되었습니다.',
+     '주변 형편과 물건의 가치를 빨리 익혔어요. 알뜰함과 책임감이 이때 자리 잡았습니다.',
+     '어른의 기대에 맞추려는 성실함이 컸어요. 그 규율이 지금의 신뢰감을 만들었습니다.',
+     '주변의 사랑과 가르침을 골고루 받았어요. 혼자 생각하는 시간이 많아 정서가 깊습니다.'],
+    ['친구·동료와 부대끼며 주관을 세웠어요. 경쟁 속에서도 내 페이스를 찾은 시기입니다.',
+     '해 보고 싶은 일을 부딪혀 보며 적성을 찾았어요. 배우고 만드는 습관이 지금도 살아 있습니다.',
+     '실무와 결과로 실력이 자리 잡았어요. 목표를 숫자로 잡는 습관이 이때 생겼습니다.',
+     '조직과 역할 속에서 인정받는 법을 배웠어요. 스스로에게 엄격해 지치기 쉬운 구간이었습니다.',
+     '공부·자격·멘토의 도움으로 기반을 다졌어요. 생각이 깊어 고민도 함께 늘었습니다.'],
+    ['남을 따라가기보다 내 기준대로 움직이고 싶어져요. 내 편인 관계와 내 몸의 리듬이 힘의 원천입니다.',
+     '쌓아 둔 경험을 말과 글로 풀어내며 성취를 느껴요. 좋아하는 일에 몰입할수록 컨디션도 올라갑니다.',
+     '일과 돈의 결실이 보이는 때예요. 벌기만큼 챙겨 쓰고 쉬는 균형이 건강의 핵심입니다.',
+     '역할이 커진 만큼 나를 돌보는 경계선이 필요해요. 일과 회복을 나눠 루틴으로 지켜 주세요.',
+     '새로운 배움과 정리하는 시간이 큰 힘이 돼요. 생각이 많아질 때일수록 몸을 먼저 움직여 주세요.'],
+    ['경쟁에서 벗어나 내 속도대로 사는 여유가 깊어져요. 또래와 어울리는 작은 모임이 활력을 줍니다.',
+     '아끼는 취미와 경험을 나눌 때 가장 빛나요. 만들고 표현하는 즐거움을 놓지 마세요.',
+     '물질적 안정과 생활의 기틀이 잘 잡혀요. 씀씀이를 가다듬으면 오랫동안 넉넉함이 이어집니다.',
+     '쌓은 신뢰와 경험이 주변의 존경으로 돌아와요. 앞장서기보다 한 발 물러서는 여유가 좋습니다.',
+     '조용히 읽고 생각하며 삶을 정리하는 시기예요. 편안한 수면과 따뜻한 식사가 가장 좋은 보약입니다.']
+  ];
+  var LIFE_CHIP = [
+    ['또래와 어울리기', '호기심 키우기', '알뜰한 습관', '규칙적인 생활', '혼자 생각하는 시간'],
+    ['동료와 네트워크', '새로운 배움', '실무·저축 감각', '역할과 휴식 경계', '자격·멘토'],
+    ['내 기준 세우기', '취미·표현 시간', '자산·노후 준비', '일·삶 경계선', '배움과 비우기'],
+    ['작은 모임', '취미 나누기', '생활비 정리', '한 발 물러서기', '독서·명상']
+  ];
+  var EL_LIFE_CHIP = ['목 기운 · 아침 산책', '화 기운 · 햇볕 10분', '토 기운 · 식후 산책', '금 기운 · 호흡 5분', '수 기운 · 수분·수면'];
 
   /* ══════════════════════════════════════════════════════════
      코치용 상세 분석 콘텐츠 (PIN 잠금 섹션 전용 · 고객 화면과 분리)
@@ -2181,6 +2389,8 @@ function siSummary(siCount) {
     renderPillars();
     renderOhaeng(elSum, siSum);
     renderTrait(dayInfo, elSum);
+    renderLuck();
+    renderLife();
     renderHealth(elSum);
     renderCta();
 
@@ -2341,6 +2551,92 @@ function siSummary(siCount) {
     }
     html += '<div class="balance-box"><span class="bb-k">보완 한 마디</span>' + lines + '</div>';
     $('traitCard').innerHTML = html;
+  }
+
+  /* ── 2027년 정미년(丁未年) 운세 ── */
+  function luck2027Info(dstem) {
+    return {
+      stem: tenGod(dstem, LUCK_STEM).name,
+      branch: tenGod(dstem, BRANCH_MAIN[LUCK_BRANCH]).name
+    };
+  }
+  function renderLuck() {
+    var C = state.current, saju = C.saju, dstem = saju.dayStem;
+    var g = luck2027Info(dstem);
+    var L = LUCK_2027[dstem];
+    var html = '<div class="card-head"><h2>2027년 운세</h2><span class="cap">정미년(丁未年)</span></div>';
+    html += '<div class="luck-banner"><div class="luck-toprow">'
+      + '<span class="luck-badge">2027년 丁未年 · 붉은 양의 해</span>'
+      + '<span class="luck-gods"><b>' + esc(g.stem) + '</b> · <b>' + esc(g.branch) + '</b>의 해</span>'
+      + '</div>'
+      + '<p class="luck-head">' + esc(L.head) + '</p>'
+      + '<ul class="luck-kw">';
+    for (var i = 0; i < L.kw.length; i++) html += '<li>' + esc(L.kw[i]) + '</li>';
+    html += '</ul></div>';
+    html += '<div class="luck-grid">'
+      + '<div class="luck-box"><span class="lb-k">전체 흐름</span><p>' + esc(L.flow) + '</p></div>'
+      + '<div class="luck-box"><span class="lb-k">일 · 관계 / 재물</span><p>' + esc(L.work) + '</p></div>'
+      + '<div class="luck-box sage"><span class="lb-k">건강 · 컨디션</span><p>' + esc(L.health) + '</p></div>'
+      + '<div class="luck-box tip"><span class="lb-k">올해 웰니스 팁</span><p>' + esc(L.tip) + '</p></div>'
+      + '</div>';
+    html += '<p class="luck-rhythm"><b>상반기</b> ' + esc(L.rhythm[0]) + ' <i>·</i> <b>하반기</b> ' + esc(L.rhythm[1]) + '</p>';
+    $('luckCard').innerHTML = html;
+  }
+
+  /* ── 인생 4단계 흐름 ── */
+  function lifeAgeOf(C) {
+    /* 2026-12-30 기준 만 나이 (생일 미도래 하루 보정) */
+    var a = 2026 - C.sy;
+    if (C.sm > 12 || (C.sm === 12 && C.sd > 30)) a -= 1;
+    return a < 0 ? 0 : a;
+  }
+  function lifeStageOf(age) {
+    return age <= 19 ? 0 : age <= 39 ? 1 : age <= 59 ? 2 : 3;
+  }
+  function renderLife() {
+    var C = state.current, saju = C.saju;
+    var age = lifeAgeOf(C);
+    var cur = lifeStageOf(age);
+    var wIdx = C.elSum.weak[0];
+    var html = '<div class="card-head"><h2>인생 4단계 흐름</h2><span class="cap">근묘화실 · 년→월→일→시</span></div>';
+    html += '<ol class="life-line">';
+    for (var s = 0; s < 4; s++) {
+      var st = LIFE_STAGE[s];
+      var pl = saju.pillars[s];
+      var isNow = s === cur;
+      html += '<li class="life-step' + (isNow ? ' now' : '') + '">'
+        + '<div class="life-rail"><span class="life-num">' + (s + 1) + '</span></div>'
+        + '<div class="life-body">'
+        + '<div class="life-top"><span class="life-stage">' + st.name + '</span>'
+        + '<span class="life-age">' + st.age + ' · ' + st.pillar + '</span>'
+        + (isNow ? '<span class="now-badge">지금 시기 · 만 ' + age + '세</span>' : '')
+        + '</div>';
+      if (pl.unknown) {
+        html += '<p class="life-head">태어난 시 미입력 · 전체 오행 균형 기준 안내</p>'
+          + '<p class="life-desc">시주 대신 전체 오행으로 안내해요. 가장 적은 <b>' + EL_INFO[wIdx].key + '</b> 기운을 채우는 노후 습관이 좋습니다.</p>'
+          + '<ul class="life-chips"><li>' + esc(EL_LIFE_CHIP[wIdx]) + '</li><li>규칙적인 취침</li></ul>';
+      } else {
+        var gName = pl.isDay ? pl.branch.god : pl.stem.god;
+        var g = GOD_GROUP[gName];
+        var stEl = pl.stem.el, brEl = pl.branch.el;
+        var pname = st.pillar + ' ' + pl.stem.han + pl.branch.han + ' · ' + pl.stem.ko + pl.branch.ko;
+        var godTxt = pl.isDay
+          ? '일간 ' + pl.stem.han + '(' + pl.stem.ko + '·' + EL_INFO[stEl].key + ') · 지지 ' + pl.branch.han + '(' + pl.branch.ko + '·' + EL_INFO[brEl].key + ') ' + pl.branch.god
+          : '천간 ' + pl.stem.han + '(' + pl.stem.ko + '·' + EL_INFO[stEl].key + ') ' + pl.stem.god + ' · 지지 ' + pl.branch.han + '(' + pl.branch.ko + '·' + EL_INFO[brEl].key + ') ' + pl.branch.god;
+        html += '<div class="life-pillar-line">'
+          + '<span class="lp-char el-' + EL_CLS[stEl] + '">' + pl.stem.han + '</span>'
+          + '<span class="lp-char el-' + EL_CLS[brEl] + '">' + pl.branch.han + '</span>'
+          + '<span class="life-pname">' + esc(pname) + '</span>'
+          + '</div>'
+          + '<p class="life-gods">' + esc(godTxt) + '</p>'
+          + '<p class="life-head">' + esc(LIFE_HEAD[s][g]) + '</p>'
+          + '<p class="life-desc">' + esc(LIFE_DESC[s][g]) + '</p>'
+          + '<ul class="life-chips"><li>' + esc(LIFE_CHIP[s][g]) + '</li><li>' + esc(EL_LIFE_CHIP[brEl]) + '</li></ul>';
+      }
+      html += '</div></li>';
+    }
+    html += '</ol>';
+    $('lifeCard').innerHTML = html;
   }
 
   function renderHealth(elSum) {
@@ -2631,7 +2927,7 @@ function siSummary(siCount) {
   $('sajuForm').addEventListener('submit', function (ev) { ev.preventDefault(); render(); });
 
   /* debug hook for verification (harmless) */
-  window.__saju = { calcSaju: calcSaju, solarToLunar: solarToLunar, lunarToSolar: lunarToSolar, lunarMonthDays: lunarMonthDays, sunApparentLon: sunApparentLon, jeolTimes: jeolTimes, termJD: termJD, hashPin: hashPin };
+  window.__saju = { calcSaju: calcSaju, solarToLunar: solarToLunar, lunarToSolar: lunarToSolar, lunarMonthDays: lunarMonthDays, sunApparentLon: sunApparentLon, jeolTimes: jeolTimes, termJD: termJD, hashPin: hashPin, tenGod: tenGod, luck2027Info: luck2027Info, lifeAgeOf: lifeAgeOf, lifeStageOf: lifeStageOf };
 })();
 </script>
 </body>
